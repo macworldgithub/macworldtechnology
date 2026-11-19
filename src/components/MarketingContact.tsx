@@ -482,6 +482,9 @@ const MarketingContact = () => {
                   <p className="text-sm text-muted-foreground">
                     10 Merna Drv, Templestowe VIC 3106, Australia
                   </p>
+                  <p className="mt-2 text-sm text-muted-foreground">
+                    1934 Derry strèet, Harrisburg, Pennsylvania PA 17104
+                  </p>
                 </div>
               </div>
             </div>
@@ -493,6 +496,9 @@ const MarketingContact = () => {
                   <p className="text-sm font-semibold text-foreground">Phone</p>
                   <p className="text-sm text-muted-foreground">
                     +61 435 386 534
+                  </p>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    +14702062485
                   </p>
                 </div>
               </div>
