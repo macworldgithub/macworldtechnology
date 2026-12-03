@@ -195,11 +195,14 @@ const AgenticContact = () => {
                 <Phone className="mt-0.5 h-5 w-5 text-primary" />
                 <div>
                   <p className="text-sm font-semibold text-foreground">Phone</p>
-                  <p className="text-sm text-muted-foreground">
+                  <p className="mb-0 text-sm leading-normal text-muted-foreground">
                     +61 435 386 534
                   </p>
-                  <p className="mt-1 text-sm text-muted-foreground">
-                    +14702062485
+                  <p className="mt-1 mb-0 text-sm leading-normal text-muted-foreground">
+                    <a href="tel:+18883912848">(888)391-2848</a>
+                  </p>
+                  <p className="mt-1 mb-0 text-sm leading-normal text-muted-foreground">
+                    <a href="tel:+12077394990">(207)739-4990</a>
                   </p>
                 </div>
               </div>
